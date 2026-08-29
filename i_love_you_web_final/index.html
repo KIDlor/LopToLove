@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I Love You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div class="controls">
+    <button id="playBtn">▶ Phát nhạc</button>
+    <button id="muteBtn">🔊</button>
+    <button id="loveBtn">❤️ Love You</button>
+    <!-- Thanh tua nhạc mới -->
+    <input type="range" id="seekSlider" min="0" max="100" value="0" step="0.1">
+  </div>
+
+  <div id="fallingHearts" class="falling-hearts"></div>
+  <div id="lovePopup" class="love-popup">
+    <div class="love-card">
+      <button id="closeLove" class="close-love">×</button>
+      <div class="photo-frame">
+        <img src="love-photo.jpg" alt="Love photo">
+        <div id="photoHearts" class="photo-hearts"></div>
+      </div>
+      <div class="love-title">I LOVE YOU</div>
+      <div class="love-subtitle">❤️ Forever & Always ❤️</div>
+    </div>
+  </div>
+
+  <audio id="music" src="music.mp3" preload="auto" loop autoplay></audio>
+  <script src="script.js"></script>
+</body>
+</html>
